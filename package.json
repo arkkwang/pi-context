@@ -1,0 +1,12 @@
+{
+  "name": "@arkkwang/pi-context",
+  "version": "0.1.0",
+  "description": "Trim idle conversation history for Pi without changing the original session",
+  "type": "module",
+  "pi": { "extensions": ["./index.js"] },
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "engines": { "node": ">=22.19.0" },
+  "files": ["index.js", "config.js", "idle-context.js", "README.zh-CN.md"],
+  "author": "arkkwang",
+  "license": "MIT"
+}
